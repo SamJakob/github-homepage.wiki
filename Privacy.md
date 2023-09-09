@@ -1,0 +1,3 @@
+As one can observe from the source code, absolutely no user data of any kind is collected by this extension and/or sent to the extension's developers. (Nor will it in future).
+
+Any data collected by sites you visit, with or without this extension installed, is done so by the publisher(s) and/or owner(s) of those sites, and is not done in connection with this extension and/or enabled or facilitated by this extension. The data is not shared with the authors of this extension. This extension and its authors are completely unassociated with GitHub and github.com.
